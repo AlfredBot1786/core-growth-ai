@@ -17,3 +17,16 @@ Thumbs.db
 # Temp
 *.tmp
 *.log
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Local research DB
+polymarket.db
+polymarket.db-wal
+polymarket.db-shm
